@@ -12,4 +12,9 @@
 
 
 ## Run Project
-Meirlbot is split into several python files, each of which can be run separately, to make debugging and developing easier. To start any python file run `python (filename).py`
+Meirlbot is split into several python files, each of which can be run separately, to make debugging and developing easier. To start any python file run `python (filename).py`. To fully function there are several background utility pieces that need to be running:
+
+| Filename      | Directory Location     | Technology     |
+|---------------|------------------------|----------------|
+| MongoDBDatabase.py | MongoDB | Python, MongoDB (pymongo), RabbitMQ |
+| logFileWriter.py | LogWriter | Python, RabbitMQ|
