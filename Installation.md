@@ -4,7 +4,10 @@
 ## Prerequisites
 | Software Name | Download Location | Start Command |
 |---------------|-------------------|---------------| 
-| MongoDB       | https://www.mongodb.com/download-center#community | mongod |
-| RabbitMQ      | https://www.rabbitmq.com/download.html | rabbitmq-server start |
-| Python Libraries | https://pip.pypa.io/en/stable/installing | pip install -r requirements.txt |
-| Google Application Credentials | https://developers.google.com/api-client-library/python/auth/api-keys | export GOOGLE_APPLICATION_CREDENTIALS= (path to json file) |
+| MongoDB       | https://www.mongodb.com/download-center#community | `mongod` |
+| RabbitMQ      | https://www.rabbitmq.com/download.html | `rabbitmq-server start` |
+| Python Libraries | https://pip.pypa.io/en/stable/installing | `pip install -r requirements.txt` |
+| Google Application Credentials | https://developers.google.com/api-client-library/python/auth/api-keys | `export GOOGLE_APPLICATION_CREDENTIALS= (path to json file)` |
+
+## Run Project
+Meirlbot is split into several python files, each of which can be run separately, to make debugging and developing easier. To start any python file run `python (filename).py`
