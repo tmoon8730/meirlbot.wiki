@@ -1,1 +1,10 @@
-More information about installing and running meirlbot to come
+# MEIRLBOT Installation Page
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
+
+## Prerequisites
+| Software Name | Download Location | Start Command |
+|---------------|-------------------|---------------| 
+| MongoDB       | https://www.mongodb.com/download-center#community | mongod |
+| RabbitMQ      | https://www.rabbitmq.com/download.html | rabbitmq-server start |
+| Python Libraries | https://pip.pypa.io/en/stable/installing | pip install -r requirements.txt |
+| Google Application Credentials | https://developers.google.com/api-client-library/python/auth/api-keys | export GOOGLE_APPLICATION_CREDENTIALS= (path to json file) |
