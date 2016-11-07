@@ -12,3 +12,6 @@ There are six main parts to the meirlbot project:
 | MongoDB | MongoDB | A non-relational no SQL database to store all the meme related information |
 | RabbitMQ | RabbitMQ | A json messaging server for communication between scripts, the MongoDB database, and the log writer |
 | LogWriter | Python | Simple python script that takes in messages from RabbitMQ and writes them to a log file |
+
+## Message System
+The meirlbot project uses the RabbitMQ message server system to exchange messages between the different python scripts. A simple message to the logging framework will allow the logger project to log it. The database runs a similar system where a message can run update, remove, or fetch operations on the MongoDB database. Check out the [RabbitMQ Schema page for more information](https://github.com/tmoon8730/meirlbot/wiki/RabbitMQ-Schema)
