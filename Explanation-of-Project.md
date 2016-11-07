@@ -1,0 +1,1 @@
+some info about the different parts to the project
