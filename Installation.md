@@ -1,5 +1,7 @@
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 
+Currently the meirlbot project is still in development and there is no simple easy way of installing the project or running it. Listed below are some steps to install and run the project.
+
 ## Prerequisites
 | Software Name | Download Location | Start Command |
 |---------------|-------------------|---------------| 
