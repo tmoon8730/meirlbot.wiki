@@ -1,0 +1,1 @@
+Some info about how to develop and contribute to the project
