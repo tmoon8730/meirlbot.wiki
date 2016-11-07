@@ -6,3 +6,6 @@ And if that didn't convince you then:
 This is a python program for analyzing meme usage on reddit's me_irl subreddit and creating relevant memes for posting
 
 The meirlbot project started as a simple meme downloading python script and has expanded to include a trending meme script, a meme creation script, a meme upload script, and a meme website.
+
+|<img src="http://image.flaticon.com/icons/svg/13/13706.svg" alt="code" width="100"/>| <img src="http://www.axis.com/sites/default/files/tools-icon.png" alt="install" width="100/> | <img src="http://imageog.flaticon.com/icons/png/512/30/30744.png" alt="explanation" withd="100/> |
+|-----------------------|-----------------|--------------------|
