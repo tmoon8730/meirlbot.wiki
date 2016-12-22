@@ -2,9 +2,9 @@
 
 And if that didn't convince you then:
 
-This is a python program for analyzing meme usage on reddit's me_irl subreddit and creating relevant memes for posting
+This is a Java Spring Boot application for analyzing meme usage on reddit's me_irl subreddit and creating relevant memes for posting
 
-The meirlbot project started as a simple meme downloading python script and has expanded to include a trending meme script, a meme creation script, a meme upload script, and a meme website.
+The meirlbot project started as a simple Python prototype and has expanded into three Java Spring Boot programs.
 
 ## Java
 For more information about the java rewrite check out the [Java Rewrite Page](https://github.com/tmoon8730/meirlbot/wiki/Java-Rewrite)
