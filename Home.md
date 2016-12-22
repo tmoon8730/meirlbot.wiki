@@ -6,9 +6,6 @@ This is a Java Spring Boot application for analyzing meme usage on reddit's me_i
 
 The meirlbot project started as a simple Python prototype and has expanded into three Java Spring Boot programs.
 
-## Java
-For more information about the java rewrite check out the [Java Rewrite Page](https://github.com/tmoon8730/meirlbot/wiki/Java-Rewrite)
-
 ## Quick Navigation
 |<img src="http://image.flaticon.com/icons/svg/13/13706.svg" alt="code" width="100"/>| <img src="http://www.axis.com/sites/default/files/tools-icon.png" alt="install" width="100"/> | <img src="http://imageog.flaticon.com/icons/png/512/30/30744.png" alt="explanation" width="100"/> |
 |--------------------------------------|--------------------------------------|--------------------------------------|
